@@ -1,0 +1,134 @@
+# REACT JS TUTORIAL – DAY 2
+## Topic: JSX (JavaScript XML)
+
+### 1. What is JSX?
+
+JSX stands for JavaScript XML.
+
+It allows us to write HTML-like code inside JavaScript while building React components.
+
+**Example:**
+```jsx
+function App() {
+    return <h1>Hello React!</h1>;
+}
+
+export default App;
+```
+
+### 2. JSX Rules
+
+**Rule 1: Return One Parent Element**
+
+JSX must return one parent element.
+
+```jsx
+function App() {
+    return (
+        <div>
+            <h1>Hello</h1>
+            <p>Welcome to React.</p>
+        </div>
+    );
+}
+```
+
+You can also use a Fragment:
+
+```jsx
+function App() {
+    return (
+        <>
+            <h1>Hello</h1>
+            <p>Welcome to React.</p>
+        </>
+    );
+}
+```
+
+**Rule 2: Close All Tags**
+
+Every JSX tag must be closed.
+
+```jsx
+<img src="photo.jpg" alt="Photo" />
+<input type="text" />
+```
+
+**Rule 3: Use `className` Instead of `class`**
+
+HTML:
+```html
+<div class="container">Hello</div>
+```
+
+JSX:
+```jsx
+<div className="container">Hello</div>
+```
+
+**Rule 4: Use camelCase for Attributes**
+
+Example:
+```jsx
+<button onClick={handleClick}>Click Me</button>
+```
+
+React uses `onClick`, not `onclick`.
+
+**Rule 5: Use Curly Braces `{}` for JavaScript**
+
+Curly braces allow us to display JavaScript variables and expressions inside JSX.
+
+```jsx
+function App() {
+    const name = "Avi";
+
+    return <h1>Hello, {name}!</h1>;
+}
+
+export default App;
+```
+
+### 3. Practical Example – Student Information
+
+```jsx
+function App() {
+    const studentName = "Avi";
+    const course = "React JS";
+    const year = 2026;
+
+    return (
+        <div>
+            <h1>Student Information</h1>
+            <p>Name: {studentName}</p>
+            <p>Course: {course}</p>
+            <p>Year: {year}</p>
+        </div>
+    );
+}
+
+export default App;
+```
+
+### 4. Important Points to Remember
+
+- JSX lets us write HTML-like markup inside JavaScript.
+- A component must return one parent element.
+- Close every JSX tag.
+- Use `className` instead of `class`.
+- Use camelCase for event attributes, such as `onClick`.
+- Use `{}` to display JavaScript values or expressions.
+- JSX is commonly written inside React files such as `App.jsx`.
+
+### 5. Day 2 Practice Tasks
+
+1. Create a heading that says "My React Learning".
+2. Create variables for your name, age, and city.
+3. Display those variables inside JSX using curly braces.
+4. Add an image and an input element. Make sure both tags are closed.
+5. Add a `className` to a div.
+
+**Day 2 Completed:** JSX Basics and Rules.
+
+**Next Lesson:** Day 3 – React Components.

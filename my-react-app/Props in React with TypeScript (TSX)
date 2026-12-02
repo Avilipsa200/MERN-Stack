@@ -1,0 +1,101 @@
+1. What are Props?
+
+Props stands for Properties.
+
+Props are used to pass data from one component to another.
+
+Props pass data from parent components to child components.
+
+Props make components reusable.
+
+2. Parent and Child Components
+
+Parent Component: The component that passes data.
+
+Child Component: The component that receives data.
+
+A parent can pass different values to the same child component.
+
+3. Types of Props
+
+Props can contain different types of data:
+
+String – Text values.
+
+Number – Numeric values.
+
+Boolean – True or false values.
+
+Array – Collection of values.
+
+Object – Collection of key-value pairs.
+
+Function – A function passed from parent to child.
+
+4. Props in TypeScript
+
+TypeScript requires prop types to be defined.
+
+We can use type or interface to define prop structures.
+
+Each prop should have the correct data type.
+
+TypeScript displays an error when an incorrect data type is passed.
+
+5. Common TypeScript Data Types
+
+Type
+
+Meaning
+
+string
+
+Text
+
+number
+
+Numeric values
+
+boolean
+
+True or false
+
+string[]
+
+Array of strings
+
+number[]
+
+Array of numbers
+
+object
+
+Collection of properties
+
+6. Important Rules of Props
+
+Props are passed from parent to child.
+
+Props are read-only.
+
+Child components should not directly modify props.
+
+Props can have different data types.
+
+Props make components reusable.
+
+TypeScript helps prevent incorrect prop values.
+
+Use .tsx for React components written with TypeScript.
+
+7. Why Use Props?
+
+Reusability
+
+Code organisation
+
+Dynamic content
+
+Easy data sharing between components
+
+Better component management
